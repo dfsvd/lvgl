@@ -1,6 +1,6 @@
 #ifndef LOG_H
 #define LOG_H
 
-void log();
+void create_login_screen();
 
 #endif
